@@ -15,10 +15,12 @@ import FaqSection from './HomePage/sections/Faq';
 import ContactSection from './HomePage/sections/Contact';
 
 
-import LogosSection from './HomePage/sections/Logos';export default function HomePage(): React.JSX.Element {
+import LogosSection from './HomePage/sections/Logos';
+import AiChatbotSection from './HomePage/sections/AiChatbot';export default function HomePage(): React.JSX.Element {
   return (
 <>
   <HeroSection />
+      <AiChatbotSection />
       <LogosSection />
 
   <ServicesSection />
