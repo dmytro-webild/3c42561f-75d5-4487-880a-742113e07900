@@ -1,19 +1,19 @@
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap');
 @import "tailwindcss";
 @import "./styles/masks.css";
 @import "./styles/animations.css";
 
 :root {
   /* @colorThemes/lightTheme/grayNavyBlue */
-  --background: rgba(7, 11, 20, 0.8);
-  --card: rgba(16, 24, 40, 0.4);
-  --foreground: #001122;
-  --primary-cta: #15479c;
-  --primary-cta-text: #f5faff;
-  --secondary-cta: #ffffff;
-  --secondary-cta-text: #001122;
-  --accent: #a8cce8;
-  --background-accent: #7ba3cf;
+  --background: #FAF8F4;
+  --card: rgba(255, 255, 255, 0.6);
+  --foreground: #191C24;
+  --primary-cta: rgba(255, 255, 255, 0.2);
+  --primary-cta-text: #191C24;
+  --secondary-cta: rgba(255, 255, 255, 0.4);
+  --secondary-cta-text: #191C24;
+  --accent: #555555;
+  --background-accent: #E5E0D8;
 
   /* @layout/border-radius/rounded */
   --radius: 0.5rem;
@@ -88,8 +88,8 @@
   --color-background-accent: var(--background-accent);
 
   /* Fonts */
-  --font-sans: 'Poppins', sans-serif;
-  --font-tight: "Inter Tight", sans-serif;
+  --font-sans: 'Fraunces', serif;
+  --font-tight: "Inter", sans-serif;
   --font-mono: monospace;
 
   /* Border Radius */
