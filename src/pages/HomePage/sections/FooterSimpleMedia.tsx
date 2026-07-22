@@ -7,6 +7,7 @@ export default function FooterSimpleMediaSection(): React.JSX.Element {
   return (
     <div data-webild-section="footer-simple-media" data-section="footer-simple-media" id="footer-simple-media">
       <FooterSimpleMedia
+        imageSrc=""
         copyright="© 2024 ValeWeb. All rights reserved."
         links={[]}
         brand="ValeWeb"
