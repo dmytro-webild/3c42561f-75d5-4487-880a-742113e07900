@@ -5,8 +5,8 @@
 
 :root {
   /* @colorThemes/lightTheme/grayNavyBlue */
-  --background: #f5faff;
-  --card: #ffffff;
+  --background: rgba(7, 11, 20, 0.8);
+  --card: rgba(16, 24, 40, 0.4);
   --foreground: #001122;
   --primary-cta: #15479c;
   --primary-cta-text: #f5faff;
