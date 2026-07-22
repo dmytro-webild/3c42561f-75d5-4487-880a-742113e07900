@@ -97,7 +97,7 @@ export default function Layout() {
         },
       ]}
       leftText="© 2024 ValeWeb. All rights reserved."
-      rightText="Ajman, UAE"
+      rightText="Dubai, UAE"
     />
       </SectionErrorBoundary>
     </StyleProvider>
