@@ -84,15 +84,102 @@ const HeroInline = () => {
           </div>
         </div>
 
-        <div className="w-content-width mx-auto mt-8 p-2 card rounded overflow-hidden rotate-x-20 md:hidden">
-          <ImageOrVideo imageSrc={"http://img.b2bpic.net/free-photo/close-up-young-colleagues-having-meeting_23-2149060242.jpg?_wi=1"} className="aspect-4/5" />
+        <div className="w-content-width mx-auto mt-8 p-4 card rounded-xl overflow-hidden rotate-x-20 md:hidden border border-border/50 shadow-xl">
+          <div className="flex flex-col gap-4">
+            <div className="flex justify-between items-center border-b border-border/10 pb-2">
+              <div className="flex items-center gap-2">
+                <Activity className="w-4 h-4 text-foreground" />
+                <h3 className="font-semibold text-sm text-foreground">Growth Dashboard</h3>
+              </div>
+            </div>
+            
+            <div className="grid grid-cols-1 gap-4">
+              <div className="p-4 rounded-lg bg-background/50 border border-border/10 flex flex-col gap-1">
+                <div className="flex items-center gap-2 text-accent">
+                  <DollarSign className="w-3 h-3" />
+                  <span className="text-xs font-medium">Monthly Revenue</span>
+                </div>
+                <motion.div className="text-2xl font-bold text-foreground">{revenueFormatted}</motion.div>
+              </div>
+              <div className="p-4 rounded-lg bg-background/50 border border-border/10 flex flex-col gap-1">
+                <div className="flex items-center gap-2 text-accent">
+                  <Users className="w-3 h-3" />
+                  <span className="text-xs font-medium">Active Leads</span>
+                </div>
+                <motion.div className="text-2xl font-bold text-foreground">{usersFormatted}</motion.div>
+              </div>
+            </div>
+          </div>
         </div>
 
         <motion.div
           style={{ rotateX: rotate, scale }}
-          className="w-content-width mx-auto mt-12 2xl:mt-8 p-2 xl:p-3 2xl:p-4 card rounded overflow-hidden hidden md:block"
+          className="w-content-width mx-auto mt-12 2xl:mt-8 p-4 xl:p-6 2xl:p-8 card rounded-xl overflow-hidden hidden md:block border border-border/50 shadow-2xl"
         >
-          <ImageOrVideo imageSrc={"http://img.b2bpic.net/free-photo/close-up-young-colleagues-having-meeting_23-2149060242.jpg?_wi=2"} className="aspect-video" />
+          <div className="flex flex-col gap-6">
+            <div className="flex justify-between items-center border-b border-border/10 pb-4">
+              <div className="flex items-center gap-2">
+                <Activity className="w-5 h-5 text-foreground" />
+                <h3 className="font-semibold text-foreground">ValeWeb Growth Dashboard</h3>
+              </div>
+              <div className="flex gap-2">
+                <div className="w-3 h-3 rounded-full bg-red-500/80"></div>
+                <div className="w-3 h-3 rounded-full bg-yellow-500/80"></div>
+                <div className="w-3 h-3 rounded-full bg-green-500/80"></div>
+              </div>
+            </div>
+            
+            <div className="grid grid-cols-3 gap-6">
+              <div className="p-6 rounded-lg bg-background/50 border border-border/10 flex flex-col gap-2">
+                <div className="flex items-center gap-2 text-accent">
+                  <DollarSign className="w-4 h-4" />
+                  <span className="text-sm font-medium">Monthly Revenue</span>
+                </div>
+                <motion.div className="text-4xl font-bold text-foreground">{revenueFormatted}</motion.div>
+                <div className="text-sm text-green-600 flex items-center gap-1 mt-2">
+                  <TrendingUp className="w-4 h-4" />
+                  <span>+34% from last month</span>
+                </div>
+              </div>
+
+              <div className="p-6 rounded-lg bg-background/50 border border-border/10 flex flex-col gap-2">
+                <div className="flex items-center gap-2 text-accent">
+                  <Users className="w-4 h-4" />
+                  <span className="text-sm font-medium">Active Leads</span>
+                </div>
+                <motion.div className="text-4xl font-bold text-foreground">{usersFormatted}</motion.div>
+                <div className="text-sm text-green-600 flex items-center gap-1 mt-2">
+                  <TrendingUp className="w-4 h-4" />
+                  <span>+12% from last month</span>
+                </div>
+              </div>
+
+              <div className="p-6 rounded-lg bg-background/50 border border-border/10 flex flex-col gap-2">
+                <div className="flex items-center gap-2 text-accent">
+                  <Activity className="w-4 h-4" />
+                  <span className="text-sm font-medium">Conversion Rate</span>
+                </div>
+                <motion.div className="text-4xl font-bold text-foreground">{conversionFormatted}</motion.div>
+                <div className="text-sm text-green-600 flex items-center gap-1 mt-2">
+                  <TrendingUp className="w-4 h-4" />
+                  <span>+5.2% from last month</span>
+                </div>
+              </div>
+            </div>
+
+            <div className="h-48 mt-4 flex items-end gap-2 w-full">
+              {bars.map((bar, i) => (
+                <div key={i} className="flex-1 flex flex-col justify-end gap-1 h-full">
+                  <motion.div 
+                    className="w-full bg-foreground/20 rounded-t-sm"
+                    style={{ 
+                      height: useTransform(smoothProgress, [0, 1], [`${bar.base}%`, `${bar.base + bar.growth}%`]) 
+                    }}
+                  />
+                </div>
+              ))}
+            </div>
+          </div>
         </motion.div>
       </div>
     </section>
