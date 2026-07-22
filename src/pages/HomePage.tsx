@@ -23,12 +23,14 @@ import ProductQuantityCardsSection from './HomePage/sections/ProductQuantityCard
 import PricingHighlightedCardsSection from './HomePage/sections/PricingHighlightedCards';
 import MetricsIconCardsSection from './HomePage/sections/MetricsIconCards';
 import TestimonialAvatarCardSection from './HomePage/sections/TestimonialAvatarCard';
-import FooterSimpleMediaSection from './HomePage/sections/FooterSimpleMedia';export default function HomePage(): React.JSX.Element {
+import FooterSimpleMediaSection from './HomePage/sections/FooterSimpleMedia';
+import SecurityCertificationsSection from './HomePage/sections/SecurityCertifications';export default function HomePage(): React.JSX.Element {
   return (
 <>
   <HeroSection />
       <AiChatbotSection />
       <LogosSection />
+      <SecurityCertificationsSection />
 
   <ServicesSection />
 
