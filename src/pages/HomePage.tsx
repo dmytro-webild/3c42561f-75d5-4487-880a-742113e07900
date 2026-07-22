@@ -16,7 +16,14 @@ import ContactSection from './HomePage/sections/Contact';
 
 
 import LogosSection from './HomePage/sections/Logos';
-import AiChatbotSection from './HomePage/sections/AiChatbot';export default function HomePage(): React.JSX.Element {
+import AiChatbotSection from './HomePage/sections/AiChatbot';
+import AboutTextSplitSection from './HomePage/sections/AboutTextSplit';
+import FeaturesBentoSection from './HomePage/sections/FeaturesBento';
+import ProductQuantityCardsSection from './HomePage/sections/ProductQuantityCards';
+import PricingHighlightedCardsSection from './HomePage/sections/PricingHighlightedCards';
+import MetricsIconCardsSection from './HomePage/sections/MetricsIconCards';
+import TestimonialAvatarCardSection from './HomePage/sections/TestimonialAvatarCard';
+import FooterSimpleMediaSection from './HomePage/sections/FooterSimpleMedia';export default function HomePage(): React.JSX.Element {
   return (
 <>
   <HeroSection />
@@ -36,6 +43,13 @@ import AiChatbotSection from './HomePage/sections/AiChatbot';export default func
   <FaqSection />
 
   <ContactSection />
+          <AboutTextSplitSection />
+          <FeaturesBentoSection />
+          <ProductQuantityCardsSection />
+          <PricingHighlightedCardsSection />
+          <MetricsIconCardsSection />
+          <TestimonialAvatarCardSection />
+          <FooterSimpleMediaSection />
     </>
   );
 }
