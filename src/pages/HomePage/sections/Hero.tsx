@@ -43,8 +43,6 @@ const HeroInline = () => {
   const conversionValue = useTransform(smoothProgress, [0, 1], [2.4, 8.7]);
   const conversionFormatted = useTransform(conversionValue, (v) => v.toFixed(1) + "%");
 
-  const chartScaleY = useTransform(smoothProgress, [0, 1], [0.3, 1]);
-
   const bars = useMemo(() => [...Array(30)].map(() => ({
     base: 10 + Math.random() * 10,
     growth: 20 + Math.random() * 10
@@ -87,91 +85,14 @@ const HeroInline = () => {
         </div>
 
         <div className="w-content-width mx-auto mt-8 p-2 card rounded overflow-hidden rotate-x-20 md:hidden">
-          <div className="aspect-4/5 bg-background rounded-md border border-border/50 p-4 flex flex-col gap-4">
-            <div>
-              <h3 className="text-base font-medium text-foreground">Revenue Growth</h3>
-              <p className="text-xs text-accent">Projected ROI</p>
-            </div>
-            <div className="flex flex-col gap-2">
-              <div className="card px-3 py-2 rounded flex justify-between items-center bg-primary-cta/10">
-                <span className="text-xs text-accent flex items-center gap-1"><DollarSign className="w-3 h-3" /> Revenue</span>
-                <motion.span className="text-base font-bold text-foreground">{revenueFormatted}</motion.span>
-              </div>
-              <div className="flex gap-2">
-                <div className="card px-3 py-2 rounded flex-1 flex flex-col">
-                  <span className="text-xs text-accent flex items-center gap-1"><Users className="w-3 h-3" /> Users</span>
-                  <motion.span className="text-sm font-semibold text-foreground">{usersFormatted}</motion.span>
-                </div>
-                <div className="card px-3 py-2 rounded flex-1 flex flex-col">
-                  <span className="text-xs text-accent flex items-center gap-1"><Activity className="w-3 h-3" /> Conv.</span>
-                  <motion.span className="text-sm font-semibold text-foreground">{conversionFormatted}</motion.span>
-                </div>
-              </div>
-            </div>
-            <div className="flex-1 flex items-end gap-1 mt-2">
-              {bars.slice(0, 15).map((bar, i) => (
-                <div key={i} className="flex-1 flex flex-col justify-end h-full gap-1">
-                  <motion.div 
-                    className="w-full bg-primary-cta/40 rounded-t-sm origin-bottom"
-                    style={{ 
-                      height: `${bar.growth}%`,
-                      scaleY: chartScaleY
-                    }}
-                  />
-                  <div 
-                    className="w-full bg-accent/20 rounded-t-sm"
-                    style={{ height: `${bar.base}%` }}
-                  />
-                </div>
-              ))}
-            </div>
-          </div>
+          <ImageOrVideo imageSrc={"http://img.b2bpic.net/free-photo/close-up-young-colleagues-having-meeting_23-2149060242.jpg?_wi=1"} className="aspect-4/5" />
         </div>
 
         <motion.div
           style={{ rotateX: rotate, scale }}
           className="w-content-width mx-auto mt-12 2xl:mt-8 p-2 xl:p-3 2xl:p-4 card rounded overflow-hidden hidden md:block"
         >
-          <div className="aspect-video bg-background rounded-md border border-border/50 p-6 flex flex-col gap-6">
-            <div className="flex items-center justify-between">
-              <div>
-                <h3 className="text-lg font-medium text-foreground">Revenue Growth</h3>
-                <p className="text-sm text-accent">Projected ROI with automation</p>
-              </div>
-              <div className="flex gap-4">
-                <div className="card px-4 py-2 rounded flex flex-col items-end">
-                  <span className="text-xs text-accent flex items-center gap-1"><Users className="w-3 h-3" /> Active Users</span>
-                  <motion.span className="text-lg font-semibold text-foreground">{usersFormatted}</motion.span>
-                </div>
-                <div className="card px-4 py-2 rounded flex flex-col items-end">
-                  <span className="text-xs text-accent flex items-center gap-1"><Activity className="w-3 h-3" /> Conversion</span>
-                  <motion.span className="text-lg font-semibold text-foreground">{conversionFormatted}</motion.span>
-                </div>
-                <div className="card px-4 py-2 rounded flex flex-col items-end bg-primary-cta/10">
-                  <span className="text-xs text-accent flex items-center gap-1"><DollarSign className="w-3 h-3" /> Total Revenue</span>
-                  <motion.span className="text-xl font-bold text-foreground">{revenueFormatted}</motion.span>
-                </div>
-              </div>
-            </div>
-            
-            <div className="flex-1 flex items-end gap-2 mt-4">
-              {bars.map((bar, i) => (
-                <div key={i} className="flex-1 flex flex-col justify-end h-full gap-1">
-                  <motion.div 
-                    className="w-full bg-primary-cta/40 rounded-t-sm origin-bottom"
-                    style={{ 
-                      height: `${bar.growth}%`,
-                      scaleY: chartScaleY
-                    }}
-                  />
-                  <div 
-                    className="w-full bg-accent/20 rounded-t-sm"
-                    style={{ height: `${bar.base}%` }}
-                  />
-                </div>
-              ))}
-            </div>
-          </div>
+          <ImageOrVideo imageSrc={"http://img.b2bpic.net/free-photo/close-up-young-colleagues-having-meeting_23-2149060242.jpg?_wi=2"} className="aspect-video" />
         </motion.div>
       </div>
     </section>
